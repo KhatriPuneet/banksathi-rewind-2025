@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-pop-yellow: #FACC15;
+  --color-pop-pink: #FD79A8;
+  --color-pop-blue: #1E1E2E;
+  --color-pop-purple: #A29BFE;
+  --color-pop-green: #00B894;
+
+  --font-sans: "Outfit", sans-serif;
+}
+
+:root {
+  background-color: var(--color-pop-blue);
+  color: white;
+}
+
+body {
+  font-family: var(--font-sans);
+  margin: 0;
+  overflow: hidden;
+}
